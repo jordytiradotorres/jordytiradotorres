@@ -1,5 +1,5 @@
 <h1 align="center">Jordy Tirado Torres</h1>
-<h3 align="center">🚀 Data Engineer | Azure Specialist | 2+ Years Experience</h3>
+<h3 align="center">🚀 Data Engineer | Azure Specialist | Frontend Developer</h3>
 
 ## 🎯 Perfil Profesional
 **Data Engineer especializado en Azure** con más de **2 años de experiencia** diseñando e implementando pipelines de datos escalables en la nube. Complemento mi experiencia en ingeniería de datos con **5 años adicionales en desarrollo Frontend con React**, brindando una perspectiva única para soluciones integrales. Busco exclusivamente posiciones como **Data Engineer** donde pueda aplicar mi expertise técnico en arquitecturas de datos modernas.
@@ -53,6 +53,18 @@
 - **Automatización** y programación de workflows
 - **Documentación técnica** y mejores prácticas
 
+## 🎖️ Certificaciones y Educación
+- **Microsoft Certified: Azure Data Fundamentals (DP900)**
+- **Microsoft Certified: Azure Fundamentals (AZ900)**
+- **Databricks Fundamentals**
+- **Generative AI Fundamentals**
+- **Formación continua** en tecnologías emergentes
+
+## 📊 Metodologías de Trabajo
+- **Agile/Scrum** para desarrollo iterativo
+- **Code Reviews** y pair programming
+- **Documentación como código**
+
 ## 🎖️ Valor Añadido
 
 ### **Perspectiva Única:**
@@ -62,29 +74,20 @@ Mi experiencia en desarrollo Frontend me proporciona:
 - **Hábitos de código limpio** transferidos de TypeScript/React
 - **Capacidad para colaborar** efectivamente con equipos de frontend
 
-### **Habilidades Transferibles:**
-- **TypeScript discipline** → Schemas de datos bien definidos
-- **React component thinking** → Pipeline modules reutilizables
-- **UI/UX awareness** → Data products intuitivos
-- **Frontend optimization** → Performance tuning en pipelines
-
 ## 📊 Disponibilidad y Objetivos
 
 - **Posición objetivo**: Data Engineer (Azure stack)
 - **Nivel**: Mid-level con rápido crecimiento potencial
 - **Disponibilidad**: Inmediata
-- **Modalidad**: Remoto, Híbrido o Presencial
-- **Ubicación**: [Tu Ciudad/País] - Flexible para relocalización
+- **Modalidad**: Remoto, Híbrido
+- **Ubicación**: Lima - Los Olivos
 
 ## 🔗 Contacto y Portafolio
 
 - **GitHub**: https://github.com/jordytiradotorres
-- **LinkedIn**: [Incluir enlace a tu perfil]
-- **Email**: [tu-email@dominio.com]
-- **Repositorio Data Engineering**: Proyectos completos disponibles
+- **LinkedIn**: https://www.linkedin.com/in/jordytiradotorres-developer/
+- **Email**: jordytiradotorres20@gmail.com
 
 ---
 
-**"Data Engineer con sólida experiencia en Azure, complementado por background en desarrollo frontend para soluciones integrales"**
-
-*Open to: Data Engineer roles • Azure-focused positions • Data Platform opportunities*
+**"Listo para contribuir desde el día uno con soluciones de datos escalables y mantenibles en Azure"**
