@@ -1,106 +1,90 @@
-<h1 align="center">Hi 👋, I'm Jordy Tirado Torres</h1>
-<h3 align="center">A passionate frontend developer from Perú</h3>
+<h1 align="center">Jordy Tirado Torres</h1>
+<h3 align="center">🚀 Data Engineer | Azure Specialist | 2+ Years Experience</h3>
 
-- 🌱 I’m currently learning **Typescript, GraphQL, NodeJS, and everything related to the frontend**
+## 🎯 Perfil Profesional
+**Data Engineer especializado en Azure** con más de **2 años de experiencia** diseñando e implementando pipelines de datos escalables en la nube. Complemento mi experiencia en ingeniería de datos con **5 años adicionales en desarrollo Frontend con React**, brindando una perspectiva única para soluciones integrales. Busco exclusivamente posiciones como **Data Engineer** donde pueda aplicar mi expertise técnico en arquitecturas de datos modernas.
 
-- 👨‍💻 All of my projects are available at [https://github.com/jordytiradotorres](https://github.com/jordytiradotorres)
+## 💼 Experiencia Técnica
 
-- 📫 How to reach me **jordytiradotorres20@gmail.com**
+### **🧠 Data Engineering (2+ años) - Azure Focus**
+- **Arquitecturas de datos**: Medallion Architecture, Data Lakehouse
+- **ETL/ELT Pipelines**: Diseño e implementación en Azure Databricks
+- **Data Governance**: Unity Catalog, Data Lineage, Quality Frameworks
+- **Orquestación**: Azure Data Factory, Triggers programados
+- **Data Storage**: Delta Lake, Azure Data Lake Storage Gen2
 
-### Who I am? 👨🏽‍💻
+### **🎨 Desarrollo Frontend (5 años) - Experiencia Complementaria**
+- **React Ecosystem**: Hooks, Context API, State Management
+- **TypeScript**: Desarrollo tipado, interfaces, mejores prácticas
+- **UI/UX Principles**: Experiencia en creación de interfaces de usuario
+- **Visualización de Datos**: Conocimiento de librerías y dashboards
 
-✔️ Full Stack Developer oriented to the Front-end with the ability to carry out web projects having
-always in mind that they are scalable in order to build as a team.
+## 🔧 Stack Tecnológico Principal (Data Engineering)
 
-### Because I? 👨🏽‍💻
+### **Azure Data Services:**
+- **Azure Databricks** (Unity Catalog, Delta Lake, PySpark)
+- **Azure Data Factory** (Pipelines, Data Flows, Integration)
+- **Azure Data Lake Storage** Gen2 (ADLS)
+- **Azure Synapse Analytics**
+- **Power BI Service**
 
-✔️ All the members of this community have excellent technical skills, however with me you will get a curious developer with great problem solving skills and above all a developer always willing to teach and learn from others.
+### **Data Engineering Tools:**
+- **PySpark / Spark SQL** para procesamiento distribuido
+- **Delta Lake** (ACID transactions, Time Travel)
+- **Python** (Pandas, ETL frameworks, APIs)
+- **SQL Avanzado** (Optimización, Performance tuning)
+- **Git / CI/CD** para pipelines de datos
 
-### My work history 👨🏽‍💻
+## 📂 Proyecto Destacado - Data Engineering
 
-✔️ My experience has been mainly on the Front-end side, for 3 years I developed static and dynamic web pages or applications, mainly using vanilla Javascript together with some technologies such as HTML, CSS, SASS, PUG, WEBPACK, REACT among others.
+### **[Databricks Movie History Project](https://github.com/jordytiradotorres/Databricks_movie_history)**
+**Implementación completa de pipeline ETL/ELT en Azure:**
+- ✅ **Medallion Architecture**: Bronze → Silver → Gold layers
+- ✅ **Unity Catalog**: Governance y gestión de metadatos
+- ✅ **Azure Data Factory**: Orquestación automatizada con triggers
+- ✅ **Delta Lake**: Formato de tabla con capacidades avanzadas
+- ✅ **Data Lineage**: Trazabilidad completa de datos
+- ✅ **Power BI Integration**: Conectividad para reporting
 
-✔️ I am currently attending Bootcamp Henry, where I was able to exercise my technical skills, but above all my social skills as a developer.
+### **Habilidades Demonstradas:**
+- **Diseño de arquitecturas** de datos escalables
+- **Implementación de pipelines** ETL/ELT optimizados
+- **Gobernanza de datos** con herramientas empresariales
+- **Automatización** y programación de workflows
+- **Documentación técnica** y mejores prácticas
 
-💪 My Skills:
+## 🎖️ Valor Añadido
 
-🔹Collaborative
-🔹Autodidact
-🔹Persistent
-🔹Teamwork
-🔹Teaching
+### **Perspectiva Única:**
+Mi experiencia en desarrollo Frontend me proporciona:
+- **Comprensión del consumo** de datos por aplicaciones
+- **Mentalidad de usuario final** en diseño de APIs de datos
+- **Hábitos de código limpio** transferidos de TypeScript/React
+- **Capacidad para colaborar** efectivamente con equipos de frontend
 
-💻 Technologies:
-🔺 Front-end:
-🔹JavaScript
-🔹HTML
-🔹CSS
-🔹ReactJS
-🔹Redux
-🔹Pug
-🔹Sass
-🔹Bootstrap
-🔹Styled Components
+### **Habilidades Transferibles:**
+- **TypeScript discipline** → Schemas de datos bien definidos
+- **React component thinking** → Pipeline modules reutilizables
+- **UI/UX awareness** → Data products intuitivos
+- **Frontend optimization** → Performance tuning en pipelines
 
-🔺 Backend:
-🔹Node
-🔹Express
-🔹Sequelize
+## 📊 Disponibilidad y Objetivos
 
-🔺 Databases:
-🔹Postgres
-🔹MongoDB
+- **Posición objetivo**: Data Engineer (Azure stack)
+- **Nivel**: Mid-level con rápido crecimiento potencial
+- **Disponibilidad**: Inmediata
+- **Modalidad**: Remoto, Híbrido o Presencial
+- **Ubicación**: [Tu Ciudad/País] - Flexible para relocalización
 
-🔺 Others:
-🔹Git
-🔹Figma
+## 🔗 Contacto y Portafolio
 
-📢 Langauges:
-🔹English (Basic)
-🔹Spanish (Native)
+- **GitHub**: https://github.com/jordytiradotorres
+- **LinkedIn**: [Incluir enlace a tu perfil]
+- **Email**: [tu-email@dominio.com]
+- **Repositorio Data Engineering**: Proyectos completos disponibles
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jordytiradotorres-developer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jordytiradotorres-developer" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
+**"Data Engineer con sólida experiencia en Azure, complementado por background en desarrollo frontend para soluciones integrales"**
 
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
-
-### Some of my projects
-
-### Countries App
-
-- El proyecto consta en mostrar todos los países del mundo traídos desde una API externa, para así manipularlos, ya sea ordenarlos por nombre, población, filtrar por continente, etc.
-  Se pueden agregar actividades y asociarlas a países dependiendo de quién posea esa actividad.
-
-- Las tecnologías utilizadas fueron:
-  FRONTEND: Javascript, React, Redux, Sass y Vercel para el deploy.
-  BACKEND: Node.js, Express, Sequelize y Heroku para el deploy.
-
-  [Countries App](https://countries-app-blush-kappa.vercel.app)
-  ![Countries app](./images/countries.png)
-
-### Heroes App
-
-- El Proyecto consta en mostrar heroes de Marvel y DC, asi tambien como buscar un heroe, la app hace una autenticación local.
-
-- Se observan temas como hooks(useReducer, useContext, useEffect, etc), routers y estilos con Bootstrap
-
-[Heroes App](https://heroes-app-eeuvsfrs0-jordytiradotorres.vercel.app)
-![Heroes app](./images/marvel.png)
-
-### Pig Game
-
-- Pequeño juego Pig Game hecho con Javascript
-
-[Pig Game](https://the-pig-game-git-master-jordytiradotorres.vercel.app)
-![Pig Game](./images/pig-game.png)
-
-### App Music
-
-- App que lista canciones o álbumes por su nombre, utilizando la api de Deezer
-
-[App Music](https://proyecto-music.vercel.app)
-![App Music](./images/music.png)
+*Open to: Data Engineer roles • Azure-focused positions • Data Platform opportunities*
