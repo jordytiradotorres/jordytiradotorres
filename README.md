@@ -1,8 +1,9 @@
 <h1 align="center">Jordy Tirado Torres</h1>
-<h3 align="center">🚀 Data Engineer | Azure Specialist | Frontend Developer</h3>
+<h3>🚀 Data Engineer | Azure Cloud Specialist | Frontend Developer (React)<h3>
+<h3>📍 Lima, Perú | 💼 Disponibilidad Inmediata<h3>
 
 ## 🎯 Perfil Profesional
-**Data Engineer especializado en Azure** con más de **2 años de experiencia** diseñando e implementando pipelines de datos escalables en la nube. Complemento mi experiencia en ingeniería de datos con **5 años adicionales en desarrollo Frontend con React**, brindando una perspectiva única para soluciones integrales. Busco exclusivamente posiciones como **Data Engineer** donde pueda aplicar mi expertise técnico en arquitecturas de datos modernas.
+**Data Engineer especializado en Azure** con 2+ años de experiencia diseñando pipelines de datos escalables. Mi transición desde **5 años como Frontend Developer con React** me proporciona una perspectiva única: construyo infraestructuras de datos pensando en el consumo final por aplicaciones. Busco posiciones como **Data Engineer** donde pueda aplicar mi expertise técnico combinado en arquitecturas cloud modernas.
 
 ## 💼 Experiencia Técnica
 
