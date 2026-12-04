@@ -17,7 +17,8 @@ También desarrollo soluciones **fullstack con Node.js**, desde el diseño de AP
 | Frontend | React, Next.js, TypeScript, JavaScript, React Hooks |
 | Gestión de estado | Zustand, Redux, Context API |
 | Datos remotos | TanStack Query, consumo de APIs REST, caché y sincronización de datos |
-| Interfaces y estilos | HTML, CSS, Sass, diseño responsive |
+| Interfaces y estilos | Tailwind CSS, shadcn/ui, HTML, CSS, Sass, diseño responsive |
+| Diseño y desarrollo | Figma, implementación de interfaces a partir de diseños, colaboración con equipos de diseño |
 | Arquitectura frontend | Microfrontends, componentes reutilizables, separación de responsabilidades |
 | Backend | Node.js, Express, Fastify, APIs REST, Zod |
 | Datos | PostgreSQL, MongoDB, SQL, Sequelize |
@@ -27,6 +28,7 @@ También desarrollo soluciones **fullstack con Node.js**, desde el diseño de AP
 ## Experiencia frontend
 
 - **Aplicaciones con React y Next.js:** desarrollo de interfaces y componentes reutilizables, integración con APIs y manejo de estados de carga, error y recuperación.
+- **Del diseño a la implementación:** experiencia en un entorno empresarial desarrollando interfaces a partir de diseños de Figma, en colaboración con el equipo de diseño y cuidando la consistencia visual y el comportamiento responsive. Trabajo con Tailwind CSS y shadcn/ui para construir y adaptar componentes de interfaz.
 - **Estado local y datos del servidor:** trabajo con Zustand, Redux y Context API para el estado de la interfaz, y con TanStack Query para consultas, mutaciones y gestión de caché.
 - **Microfrontends:** experiencia trabajando con interfaces divididas en módulos e integrándolos en una experiencia de usuario coherente.
 - **Pruebas y calidad:** uso de Vitest para verificar lógica y comportamiento, y Playwright para validar recorridos completos en el navegador.
