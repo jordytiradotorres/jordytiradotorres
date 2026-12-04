@@ -4,51 +4,11 @@
 
 Lima, Perú
 
-Soy desarrollador frontend especializado en **React, Next.js y TypeScript**. Construyo aplicaciones web con atención a la experiencia de usuario, el rendimiento y la mantenibilidad del código. Mi enfoque combina interfaces claras con una estructura técnica que permita evolucionar el producto sin añadir complejidad innecesaria.
+Soy desarrollador frontend especializado en **React, Next.js y TypeScript**, con experiencia en **microfrontends** y en la implementación de interfaces a partir de diseños de **Figma** en entornos empresariales. Cuido la experiencia de usuario, la consistencia visual, el rendimiento y la mantenibilidad del código.
 
-He trabajado con **Zustand y Redux** para la gestión de estado, **TanStack Query** para datos remotos y **Vitest** para pruebas automatizadas. También tengo experiencia trabajando con **microfrontends**, con foco en la organización modular y la integración de interfaces.
+También desarrollo soluciones **fullstack con Node.js**, integrando APIs, bases de datos y servicios. Trabajo con herramientas de IA para desarrollo, revisando los cambios y verificando su comportamiento mediante pruebas.
 
-También desarrollo soluciones **fullstack con Node.js**, desde el diseño de APIs y la persistencia de datos hasta la integración de servicios y el despliegue. Entender el recorrido completo de una funcionalidad me ayuda a tomar mejores decisiones en el frontend y a colaborar con equipos de backend, diseño y producto.
-
-## Stack técnico
-
-| Área | Tecnologías y herramientas |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, React Hooks |
-| Gestión de estado | Zustand, Redux, Context API |
-| Datos remotos | TanStack Query, consumo de APIs REST, caché y sincronización de datos |
-| Interfaces y estilos | Tailwind CSS, shadcn/ui, HTML, CSS, Sass, diseño responsive |
-| Diseño y desarrollo | Figma, implementación de interfaces a partir de diseños, colaboración con equipos de diseño |
-| Arquitectura frontend | Microfrontends, componentes reutilizables, separación de responsabilidades |
-| Backend | Node.js, Express, Fastify, APIs REST, Zod |
-| Datos | PostgreSQL, MongoDB, SQL, Sequelize |
-| Calidad | Vitest, Playwright, pruebas de integración y revisión de código |
-| Entrega y operación | Git, Docker Compose, Vite, Vercel |
-
-## Experiencia frontend
-
-- **Aplicaciones con React y Next.js:** desarrollo de interfaces y componentes reutilizables, integración con APIs y manejo de estados de carga, error y recuperación.
-- **Del diseño a la implementación:** experiencia en un entorno empresarial desarrollando interfaces a partir de diseños de Figma, en colaboración con el equipo de diseño y cuidando la consistencia visual y el comportamiento responsive. Trabajo con Tailwind CSS y shadcn/ui para construir y adaptar componentes de interfaz.
-- **Estado local y datos del servidor:** trabajo con Zustand, Redux y Context API para el estado de la interfaz, y con TanStack Query para consultas, mutaciones y gestión de caché.
-- **Microfrontends:** experiencia trabajando con interfaces divididas en módulos e integrándolos en una experiencia de usuario coherente.
-- **Pruebas y calidad:** uso de Vitest para verificar lógica y comportamiento, y Playwright para validar recorridos completos en el navegador.
-
-## Cómo trabajo
-
-- **Parto del comportamiento que necesita el usuario.** Busco que cada entrega resuelva un flujo completo y tenga criterios claros de validación.
-- **Cuido los límites de la aplicación.** Tipado estricto, validación de entradas, manejo de errores y contratos claros entre frontend y backend.
-- **Verifico los casos que suelen fallar.** Además del recorrido exitoso, considero concurrencia, reintentos, reconexiones y recuperación de estado.
-- **Priorizo código comprensible.** Prefiero soluciones proporcionales al problema, decisiones documentadas y revisiones que faciliten el trabajo del equipo.
-
-## IA aplicada al desarrollo
-
-Integro **Codex y asistentes de IA** en mi flujo de trabajo para explorar alternativas, implementar funcionalidades, depurar problemas y preparar pruebas y documentación. Mantengo la revisión técnica de los cambios y verifico su comportamiento antes de darlos por terminados.
-
-Sigo ampliando mis conocimientos en **React, Next.js, arquitectura fullstack y herramientas de IA para desarrollo**. Busco incorporar lo aprendido en proyectos concretos y contrastarlo con documentación y pruebas.
-
-## Proyecto destacado
-
-### Aplicación fullstack de subastas
+## Proyecto destacado · Subastas en tiempo real
 
 Aplicación de subastas de equipamiento con pujas en tiempo real, cierre automático, notificaciones al ganador y checkout en USD con un servicio mock de Stripe.
 
@@ -59,9 +19,49 @@ Aplicación de subastas de equipamiento con pujas en tiempo real, cierre automá
 - **Observabilidad:** trazas de negocio con OpenTelemetry y Jaeger a través de pujas, cierre, notificaciones y pago.
 - **Validación:** pruebas unitarias, de integración y del flujo completo en navegador.
 
-[Abrir demo en Vercel](https://proyecto-fullstack-subastas.vercel.app/)
+[Demo temporal de subastas · requiere backend activo](https://proyecto-fullstack-subastas.vercel.app/)
 
 > Demo temporal con identidades de prueba y pagos simulados. El frontend está en Vercel; la disponibilidad de las funciones depende de que el backend de demostración permanezca activo. El código se mantiene en un repositorio privado.
+
+## Otros proyectos con código público
+
+Una selección de proyectos con **código público** y demos para revisar su interfaz y funcionamiento.
+
+| Proyecto | Qué puedes revisar | Enlaces |
+| --- | --- | --- |
+| Cotizador de seguros · reto frontend | Flujo de formulario, selección de planes y resumen; React, TypeScript, Zustand, React Hook Form y Zod. | [Código](https://github.com/jordytiradotorres/reto-rimac) · [Demo](https://reto-frontend-jordy-tirado.netlify.app/) |
+| Gifs App | Búsqueda con Giphy, hooks personalizados, historial de consultas y pruebas con Vitest y Testing Library. | [Código](https://github.com/jordytiradotorres/GifsApp) · [Demo](https://proyecto-react-gifs.netlify.app/) |
+| Scramble Words | Juego con estado gestionado mediante reducers tipados, Tailwind CSS y componentes de interfaz. | [Código](https://github.com/jordytiradotorres/Scramble-Words) · [Demo](https://scramble-words-game.netlify.app/) |
+| Promptoteca | Biblioteca de prompts con almacenamiento local, calificaciones e importación/exportación JSON; HTML, CSS y JavaScript. | [Código](https://github.com/jordytiradotorres/promptoteca) · [Demo](https://promptoteca-jordy.netlify.app/) |
+
+## Stack técnico
+
+| Área | Tecnologías y herramientas |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, React Hooks, React Router |
+| Gestión de estado | Zustand, Redux, Context API |
+| Formularios | React Hook Form, Zod |
+| Datos remotos | TanStack Query, consumo de APIs REST, caché y sincronización de datos |
+| Interfaces y estilos | Tailwind CSS, shadcn/ui, HTML, CSS, Sass, diseño responsive |
+| Diseño y desarrollo | Figma, implementación de interfaces a partir de diseños, colaboración con equipos de diseño |
+| Arquitectura frontend | Microfrontends, componentes reutilizables, separación de responsabilidades |
+| Backend | Node.js, Express, Fastify, APIs REST, Zod |
+| Datos | PostgreSQL, MongoDB, SQL, Sequelize |
+| Calidad | Vitest, Testing Library, Playwright, pruebas de integración y revisión de código |
+| Entrega y operación | Git, Docker Compose, Vite, Vercel |
+
+## Experiencia y forma de trabajo
+
+- **Interfaces y arquitectura:** React, Next.js, componentes reutilizables y experiencia con microfrontends. Busco una estructura proporcional al producto y responsabilidades claras entre módulos.
+- **Del diseño al código:** implementación de diseños de Figma en colaboración con equipos de diseño; Tailwind CSS y shadcn/ui para adaptar componentes, estilos y comportamiento responsive.
+- **Estado y datos:** Zustand, Redux y Context API para el estado de la interfaz; TanStack Query para consultas, mutaciones y caché. Formularios con React Hook Form y validación con Zod.
+- **Calidad de entrega:** tipado estricto, revisión de código y pruebas con Vitest, Testing Library y Playwright. Verifico también errores, reintentos, reconexiones y recuperación de estado.
+
+## IA aplicada al desarrollo
+
+Integro **Codex y asistentes de IA** en mi flujo de trabajo para explorar alternativas, implementar funcionalidades, depurar problemas y preparar pruebas y documentación. Mantengo la revisión técnica de los cambios y verifico su comportamiento antes de darlos por terminados.
+
+Sigo ampliando mis conocimientos en **React, Next.js, arquitectura fullstack y herramientas de IA para desarrollo**. Busco incorporar lo aprendido en proyectos concretos y contrastarlo con documentación y pruebas.
 
 ## Conocimientos complementarios
 
