@@ -6,18 +6,30 @@ Lima, Perú
 
 Soy desarrollador frontend especializado en **React, Next.js y TypeScript**. Construyo aplicaciones web con atención a la experiencia de usuario, el rendimiento y la mantenibilidad del código. Mi enfoque combina interfaces claras con una estructura técnica que permita evolucionar el producto sin añadir complejidad innecesaria.
 
+He trabajado con **Zustand y Redux** para la gestión de estado, **TanStack Query** para datos remotos y **Vitest** para pruebas automatizadas. También tengo experiencia trabajando con **microfrontends**, con foco en la organización modular y la integración de interfaces.
+
 También desarrollo soluciones **fullstack con Node.js**, desde el diseño de APIs y la persistencia de datos hasta la integración de servicios y el despliegue. Entender el recorrido completo de una funcionalidad me ayuda a tomar mejores decisiones en el frontend y a colaborar con equipos de backend, diseño y producto.
 
 ## Stack técnico
 
 | Área | Tecnologías y herramientas |
 | --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass |
-| Estado e interfaces | React Hooks, Context API, Redux, diseño responsive |
+| Frontend | React, Next.js, TypeScript, JavaScript, React Hooks |
+| Gestión de estado | Zustand, Redux, Context API |
+| Datos remotos | TanStack Query, consumo de APIs REST, caché y sincronización de datos |
+| Interfaces y estilos | HTML, CSS, Sass, diseño responsive |
+| Arquitectura frontend | Microfrontends, componentes reutilizables, separación de responsabilidades |
 | Backend | Node.js, Express, Fastify, APIs REST, Zod |
 | Datos | PostgreSQL, MongoDB, SQL, Sequelize |
 | Calidad | Vitest, Playwright, pruebas de integración y revisión de código |
 | Entrega y operación | Git, Docker Compose, Vite, Vercel |
+
+## Experiencia frontend
+
+- **Aplicaciones con React y Next.js:** desarrollo de interfaces y componentes reutilizables, integración con APIs y manejo de estados de carga, error y recuperación.
+- **Estado local y datos del servidor:** trabajo con Zustand, Redux y Context API para el estado de la interfaz, y con TanStack Query para consultas, mutaciones y gestión de caché.
+- **Microfrontends:** experiencia trabajando con interfaces divididas en módulos e integrándolos en una experiencia de usuario coherente.
+- **Pruebas y calidad:** uso de Vitest para verificar lógica y comportamiento, y Playwright para validar recorridos completos en el navegador.
 
 ## Cómo trabajo
 
