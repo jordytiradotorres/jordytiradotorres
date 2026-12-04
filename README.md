@@ -1,94 +1,64 @@
-<h1 align="center">Jordy Tirado Torres</h1>
-<h3>🚀 Data Engineer | Azure Cloud Specialist | Frontend Developer (React)<h3>
-<h3>📍 Lima, Perú | 💼 Disponibilidad Inmediata<h3>
+# Jordy Tirado Torres
 
-## 🎯 Perfil Profesional
-**Data Engineer especializado en Azure** con 2+ años de experiencia diseñando pipelines de datos escalables. Mi transición desde **5 años como Frontend Developer con React** me proporciona una perspectiva única: construyo infraestructuras de datos pensando en el consumo final por aplicaciones. Busco posiciones como **Data Engineer** donde pueda aplicar mi expertise técnico combinado en arquitecturas cloud modernas.
+**Senior Frontend Developer · React & Next.js · Fullstack con Node.js**
 
-## 💼 Experiencia Técnica
+Lima, Perú
 
-### **🧠 Data Engineering (2+ años) - Azure Focus**
-- **Arquitecturas de datos**: Medallion Architecture, Data Lakehouse
-- **ETL/ELT Pipelines**: Diseño e implementación en Azure Databricks
-- **Data Governance**: Unity Catalog, Data Lineage, Quality Frameworks
-- **Orquestación**: Azure Data Factory, Triggers programados
-- **Data Storage**: Delta Lake, Azure Data Lake Storage Gen2
+Soy desarrollador frontend especializado en **React, Next.js y TypeScript**. Construyo aplicaciones web con atención a la experiencia de usuario, el rendimiento y la mantenibilidad del código. Mi enfoque combina interfaces claras con una estructura técnica que permita evolucionar el producto sin añadir complejidad innecesaria.
 
-### **🎨 Desarrollo Frontend (5 años) - Experiencia Complementaria**
-- **React Ecosystem**: Hooks, Context API, State Management
-- **TypeScript**: Desarrollo tipado, interfaces, mejores prácticas
-- **UI/UX Principles**: Experiencia en creación de interfaces de usuario
-- **Visualización de Datos**: Conocimiento de librerías y dashboards
+También desarrollo soluciones **fullstack con Node.js**, desde el diseño de APIs y la persistencia de datos hasta la integración de servicios y el despliegue. Entender el recorrido completo de una funcionalidad me ayuda a tomar mejores decisiones en el frontend y a colaborar con equipos de backend, diseño y producto.
 
-## 🔧 Stack Tecnológico Principal (Data Engineering)
+## Stack técnico
 
-### **Azure Data Services:**
-- **Azure Databricks** (Unity Catalog, Delta Lake, PySpark)
-- **Azure Data Factory** (Pipelines, Data Flows, Integration)
-- **Azure Data Lake Storage** Gen2 (ADLS)
-- **Azure Synapse Analytics**
-- **Power BI Service**
+| Área | Tecnologías y herramientas |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass |
+| Estado e interfaces | React Hooks, Context API, Redux, diseño responsive |
+| Backend | Node.js, Express, Fastify, APIs REST, Zod |
+| Datos | PostgreSQL, MongoDB, SQL, Sequelize |
+| Calidad | Vitest, Playwright, pruebas de integración y revisión de código |
+| Entrega y operación | Git, Docker Compose, Vite, Vercel |
 
-### **Data Engineering Tools:**
-- **PySpark / Spark SQL** para procesamiento distribuido
-- **Delta Lake** (ACID transactions, Time Travel)
-- **Python** (Pandas, ETL frameworks, APIs)
-- **SQL Avanzado** (Optimización, Performance tuning)
-- **Git / CI/CD** para pipelines de datos
+## Cómo trabajo
 
-## 📂 Proyecto Destacado - Data Engineering
+- **Parto del comportamiento que necesita el usuario.** Busco que cada entrega resuelva un flujo completo y tenga criterios claros de validación.
+- **Cuido los límites de la aplicación.** Tipado estricto, validación de entradas, manejo de errores y contratos claros entre frontend y backend.
+- **Verifico los casos que suelen fallar.** Además del recorrido exitoso, considero concurrencia, reintentos, reconexiones y recuperación de estado.
+- **Priorizo código comprensible.** Prefiero soluciones proporcionales al problema, decisiones documentadas y revisiones que faciliten el trabajo del equipo.
 
-### **[Databricks Movie History Project](https://github.com/jordytiradotorres/Databricks_movie_history)**
-**Implementación completa de pipeline ETL/ELT en Azure:**
-- ✅ **Medallion Architecture**: Bronze → Silver → Gold layers
-- ✅ **Unity Catalog**: Governance y gestión de metadatos
-- ✅ **Azure Data Factory**: Orquestación automatizada con triggers
-- ✅ **Delta Lake**: Formato de tabla con capacidades avanzadas
-- ✅ **Data Lineage**: Trazabilidad completa de datos
-- ✅ **Power BI Integration**: Conectividad para reporting
+## IA aplicada al desarrollo
 
-### **Habilidades Demonstradas:**
-- **Diseño de arquitecturas** de datos escalables
-- **Implementación de pipelines** ETL/ELT optimizados
-- **Gobernanza de datos** con herramientas empresariales
-- **Automatización** y programación de workflows
-- **Documentación técnica** y mejores prácticas
+Integro **Codex y asistentes de IA** en mi flujo de trabajo para explorar alternativas, implementar funcionalidades, depurar problemas y preparar pruebas y documentación. Mantengo la revisión técnica de los cambios y verifico su comportamiento antes de darlos por terminados.
 
-## 🎖️ Certificaciones y Educación
-- **Microsoft Certified: Azure Data Fundamentals (DP900)**
-- **Microsoft Certified: Azure Fundamentals (AZ900)**
-- **Databricks Fundamentals**
-- **Generative AI Fundamentals**
-- **Formación continua** en tecnologías emergentes
+Sigo ampliando mis conocimientos en **React, Next.js, arquitectura fullstack y herramientas de IA para desarrollo**. Busco incorporar lo aprendido en proyectos concretos y contrastarlo con documentación y pruebas.
 
-## 📊 Metodologías de Trabajo
-- **Agile/Scrum** para desarrollo iterativo
-- **Code Reviews** y pair programming
-- **Documentación como código**
+## Proyecto destacado
 
-## 🎖️ Valor Añadido
+### Aplicación fullstack de subastas
 
-### **Perspectiva Única:**
-Mi experiencia en desarrollo Frontend me proporciona:
-- **Comprensión del consumo** de datos por aplicaciones
-- **Mentalidad de usuario final** en diseño de APIs de datos
-- **Hábitos de código limpio** transferidos de TypeScript/React
-- **Capacidad para colaborar** efectivamente con equipos de frontend
+Aplicación de subastas de equipamiento con pujas en tiempo real, cierre automático, notificaciones al ganador y checkout en USD con un servicio mock de Stripe.
 
-## 📊 Disponibilidad y Objetivos
+- **Frontend:** React y TypeScript, actualizaciones en tiempo real y recuperación tras desconexiones.
+- **Backend:** Node.js y Fastify, PostgreSQL, validación con Zod y control de pujas concurrentes.
+- **Procesamiento asíncrono:** workers de cierre y notificaciones, Redis, RabbitMQ y patrón outbox.
+- **Checkout:** creación idempotente de sesiones, webhooks firmados y confirmación del pago para comprador y vendedor.
+- **Observabilidad:** trazas de negocio con OpenTelemetry y Jaeger a través de pujas, cierre, notificaciones y pago.
+- **Validación:** pruebas unitarias, de integración y del flujo completo en navegador.
 
-- **Posición objetivo**: Data Engineer (Azure stack)
-- **Nivel**: Mid-level con rápido crecimiento potencial
-- **Disponibilidad**: Inmediata
-- **Modalidad**: Remoto, Híbrido
-- **Ubicación**: Lima - Los Olivos
+[Abrir demo en Vercel](https://proyecto-fullstack-subastas.vercel.app/)
 
-## 🔗 Contacto y Portafolio
+> Demo temporal con identidades de prueba y pagos simulados. El frontend está en Vercel; la disponibilidad de las funciones depende de que el backend de demostración permanezca activo. El código se mantiene en un repositorio privado.
 
-- **GitHub**: https://github.com/jordytiradotorres
-- **LinkedIn**: https://www.linkedin.com/in/jordytiradotorres-developer/
-- **Email**: jordytiradotorres20@gmail.com
+## Conocimientos complementarios
 
----
+Mi formación en **Azure y procesamiento de datos** complementa mi trabajo como desarrollador: me aporta contexto para integrar aplicaciones con servicios cloud, APIs y flujos de información.
 
-**"Listo para contribuir desde el día uno con soluciones de datos escalables y mantenibles en Azure"**
+- Microsoft Certified: Azure Fundamentals (AZ-900).
+- Microsoft Certified: Azure Data Fundamentals (DP-900).
+- Databricks Fundamentals y Generative AI Fundamentals.
+
+## Contacto
+
+Me interesan oportunidades como **Senior Frontend Developer con React/Next.js** y posiciones **Fullstack con foco en frontend**.
+
+[LinkedIn](https://www.linkedin.com/in/jordytiradotorres-developer/) · [Email](mailto:jordytiradotorres20@gmail.com) · [GitHub](https://github.com/jordytiradotorres)
