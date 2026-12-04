@@ -59,7 +59,7 @@ Una selección de proyectos con **código público** y demos para revisar su int
 
 ## Desarrollo asistido por IA y trabajo con agentes de programación
 
-Trabajo con **Codex, asistentes de IA y agentes de programación** para explorar alternativas y delegar tareas de implementación, depuración, pruebas y documentación. Mantengo la supervisión y la revisión técnica de los cambios, y verifico su comportamiento antes de darlos por terminados.
+Trabajo con **Codex y Claude Code** como asistentes de IA y agentes de programación para explorar alternativas y delegar tareas de implementación, depuración, pruebas y documentación. Mantengo la supervisión y la revisión técnica de los cambios, y verifico su comportamiento antes de darlos por terminados.
 
 Sigo ampliando mis conocimientos en **React, Next.js, arquitectura fullstack y herramientas de IA para desarrollo**. Busco incorporar lo aprendido en proyectos concretos y contrastarlo con documentación y pruebas.
 
