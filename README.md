@@ -6,7 +6,7 @@ Lima, Perú
 
 Soy desarrollador frontend especializado en **React, Next.js y TypeScript**, con experiencia en **microfrontends** y en la implementación de interfaces a partir de diseños de **Figma** en entornos empresariales. Cuido la experiencia de usuario, la consistencia visual, el rendimiento y la mantenibilidad del código.
 
-También desarrollo soluciones **fullstack con Node.js**, integrando APIs, bases de datos y servicios. Trabajo con herramientas de IA para desarrollo, revisando los cambios y verificando su comportamiento mediante pruebas.
+También desarrollo soluciones **fullstack con Node.js**, integrando APIs, bases de datos y servicios. Incorporo **desarrollo asistido por IA y trabajo con agentes de programación** a mi flujo de trabajo, revisando los cambios y verificando su comportamiento mediante pruebas.
 
 ## Proyecto destacado · Subastas en tiempo real
 
@@ -57,9 +57,9 @@ Una selección de proyectos con **código público** y demos para revisar su int
 - **Estado y datos:** Zustand, Redux y Context API para el estado de la interfaz; TanStack Query para consultas, mutaciones y caché. Formularios con React Hook Form y validación con Zod.
 - **Calidad de entrega:** tipado estricto, revisión de código y pruebas con Vitest, Testing Library y Playwright. Verifico también errores, reintentos, reconexiones y recuperación de estado.
 
-## IA aplicada al desarrollo
+## Desarrollo asistido por IA y trabajo con agentes de programación
 
-Integro **Codex y asistentes de IA** en mi flujo de trabajo para explorar alternativas, implementar funcionalidades, depurar problemas y preparar pruebas y documentación. Mantengo la revisión técnica de los cambios y verifico su comportamiento antes de darlos por terminados.
+Trabajo con **Codex, asistentes de IA y agentes de programación** para explorar alternativas y delegar tareas de implementación, depuración, pruebas y documentación. Mantengo la supervisión y la revisión técnica de los cambios, y verifico su comportamiento antes de darlos por terminados.
 
 Sigo ampliando mis conocimientos en **React, Next.js, arquitectura fullstack y herramientas de IA para desarrollo**. Busco incorporar lo aprendido en proyectos concretos y contrastarlo con documentación y pruebas.
 
